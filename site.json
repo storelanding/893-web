@@ -1,0 +1,42 @@
+{
+  "appName": "Ai Photo Editor",
+  "tagline": "",
+  "features": [
+    "Image to Video with AI templates",
+    "Remove Object (brush, eraser, size, undo/redo)",
+    "Beauty Studio (Face Edit, Retouch, Makeup, Body, Adjust)",
+    "Text to Image (500-character prompt, inspiration styles)",
+    "Photo Restore (before/after slider)",
+    "Background change (None, Studio, Beach, Mountains)",
+    "Discovery feed",
+    "Regeneration",
+    "In-app Library",
+    "Likes and favourites"
+  ],
+  "languages": ["en"],
+  "companyName": "ANTAI Studio",
+  "companyAddress": "",
+  "contactEmail": "pro.antdev@gmail.com",
+  "dataCollected": "",
+  "thirdParties": ["Google AdMob"],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "storeUrl": null,
+  "packageName": null,
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "images": [
+    {"file": "assets/img/icon.jpg", "source": "pm-upload", "feature": "app icon"},
+    {"file": "assets/img/screen-video.webp", "source": "pm-upload", "feature": "Image to Video"},
+    {"file": "assets/img/screen-remove.webp", "source": "pm-upload", "feature": "Remove Object"},
+    {"file": "assets/img/screen-beauty.webp", "source": "pm-upload", "feature": "Beauty Studio"},
+    {"file": "assets/img/screen-text.webp", "source": "pm-upload", "feature": "Text to Image"},
+    {"file": "assets/img/screen-restore.webp", "source": "pm-upload", "feature": "Photo Restore"},
+    {"file": "assets/img/screen-background.webp", "source": "pm-upload", "feature": "Background"}
+  ]
+}

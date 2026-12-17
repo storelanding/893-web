@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ai Photo Editor — Turn photos into videos and edit them with AI | Android app on Google Play</title>
+<meta name="description" content="Ai Photo Editor is an Android app on Google Play. Animate photos into videos with AI templates, remove objects, retouch portraits, restore old photos, change backgrounds and create images from text.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ai Photo Editor — Android app on Google Play">
+<meta property="og:description" content="Animate photos into videos, remove objects, retouch portraits, restore old photos and create images from text, all with AI.">
+<meta property="og:image" content="assets/img/icon.jpg">
+<meta name="theme-color" content="#7b2ff0">
+<link rel="icon" href="assets/img/icon.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="assets/img/icon.jpg">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Ai Photo Editor","operatingSystem":"Android","applicationCategory":"MultimediaApplication","description":"Android app for animating photos into videos with AI templates, removing objects, retouching portraits, restoring old photos, changing backgrounds and creating images from text.","publisher":{"@type":"Organization","name":"ANTAI Studio","email":"pro.antdev@gmail.com"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is Ai Photo Editor?","acceptedAnswer":{"@type":"Answer","text":"Ai Photo Editor is an Android app on Google Play that combines AI video creation with photo editing tools: image to video templates, object removal, beauty retouching, text to image, photo restoration and background changes."}},
+{"@type":"Question","name":"How do I make a video?","acceptedAnswer":{"@type":"Answer","text":"Open the Home screen, browse the template categories, pick a style, choose your photo and tap Generate video. The app creates the video for you without any manual editing."}},
+{"@type":"Question","name":"Can I try a different result?","acceptedAnswer":{"@type":"Answer","text":"Yes. Generate the video again to explore alternative outputs, and experiment with other templates and video durations."}},
+{"@type":"Question","name":"Where are my videos kept?","acceptedAnswer":{"@type":"Answer","text":"Generated content appears in the in-app Library, where you can download videos to your device, share them or delete them."}},
+{"@type":"Question","name":"How do credits work?","acceptedAnswer":{"@type":"Answer","text":"Videos are generated with credits available in your account. Free users receive daily credits, and the number of credits a video needs depends on the selected template and video duration."}},
+{"@type":"Question","name":"Can I remove an object from a photo?","acceptedAnswer":{"@type":"Answer","text":"Yes. Brush over the object, use the eraser to fine-tune the selection, set the brush size and tap Remove object."}},
+{"@type":"Question","name":"How is my data handled?","acceptedAnswer":{"@type":"Answer","text":"Content you submit is used only to deliver the result you asked for and is deleted automatically within 7 days. We do not sell personal information or use it to train AI models. Read the Privacy Policy for details."}},
+{"@type":"Question","name":"How do I contact support?","acceptedAnswer":{"@type":"Answer","text":"Email pro.antdev@gmail.com with your question or feedback."}}
+]}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.7 1.8L21.5 18.5l-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></symbol>
+    <symbol id="i-eraser" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20H9l-5-5a2 2 0 010-2.8l8.2-8.2a2 2 0 012.8 0l5 5a2 2 0 010 2.8L12 20"/><path d="M7 13l6 6"/></symbol>
+    <symbol id="i-face" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 007 0"/><path d="M9 9.5h.01M15 9.5h.01"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2"/><path d="M12 5v14"/><path d="M9 19h6"/></symbol>
+    <symbol id="i-restore" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 109-9 9 9 0 00-6.4 2.6L3 8"/><path d="M3 3v5h5"/><path d="M12 8v4l3 2"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.6a5.2 5.2 0 00-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 00-7.4 7.4L12 21.8l8.8-8.8a5.2 5.2 0 000-7.4z"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-15.5 6.2L3 16"/><path d="M3 21v-5h5"/><path d="M3 12A9 9 0 0118.5 5.8L21 8"/><path d="M21 3v5h-5"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 010 3h-3a1.5 1.5 0 000 3H15"/></symbol>
+    <symbol id="i-gplay" viewBox="0 0 24 24"><path fill="currentColor" d="M4.2 2.6c-.2.2-.3.6-.3 1v16.8c0 .4.1.8.3 1l9.4-9.4zM15 13.4l-9.6 9.6c.3.1.7 0 1.1-.2l11.2-6.4zM19.2 10.6l-2.8-1.6-3 3 3 3 2.8-1.6c.8-.5.8-2.3 0-2.8zM6.5 1.2c-.4-.2-.8-.3-1.1-.2L15 10.6l3.4-3.4z"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand-link" href="index.html"><img src="assets/img/icon.jpg" width="38" height="38" alt="Ai Photo Editor app icon">Ai Photo Editor</a>
+    <nav class="menu" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="policies.html">Privacy</a>
+    </nav>
+    <span class="store-tag">Android · Google Play</span>
+  </div>
+</header>
+
+<main>
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">AI video and photo app · Available on Google Play</span>
+      <h1>Turn photos into videos and <span>edit them with AI</span></h1>
+      <p class="lead">Ai Photo Editor is an Android app for people who want more from their pictures. Pick a template to bring a photo to life as a video, then remove objects, retouch portraits, restore old photos, swap backgrounds or create new images from a few words.</p>
+      <div class="cta-row">
+        <span class="play-badge"><svg aria-hidden="true"><use href="#i-gplay"/></svg><span><small>Available on</small><strong>Google Play</strong></span></span>
+        <a class="btn ghost" href="#features">See features</a>
+      </div>
+      <ul class="chips">
+        <li><svg aria-hidden="true"><use href="#i-phone"/></svg>Made for Android</li>
+        <li><svg aria-hidden="true"><use href="#i-play"/></svg>Ready-to-use video templates</li>
+        <li><svg aria-hidden="true"><use href="#i-coin"/></svg>Daily credits for free users</li>
+      </ul>
+    </div>
+    <div class="hero-shots" aria-label="Screens from the Ai Photo Editor app">
+      <img class="shot" src="assets/img/screen-video.webp" width="390" height="693" alt="Image to Video screen with the Animate Photos With AI Magic headline and a template picker" fetchpriority="high" decoding="async">
+      <img class="shot" src="assets/img/screen-beauty.webp" width="390" height="693" alt="Beauty Studio screen with Face Edit, Retouch, Makeup, Body and Adjust tools" fetchpriority="high" decoding="async">
+    </div>
+  </div>
+</section>
+
+<!-- Highlights -->
+<section class="alt" aria-labelledby="hl">
+  <div class="container">
+    <div class="sec-head"><h2 id="hl">What you can do in one app</h2><p>Video creation and photo editing share one simple, template-driven experience.</p></div>
+    <div class="grid g4">
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-play"/></svg></div><h3>Photos to videos</h3><p>Choose an AI video template and let the app animate your picture.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-image"/></svg></div><h3>Smart photo tools</h3><p>Remove objects, retouch faces, restore old shots and change backdrops.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-text"/></svg></div><h3>Words into images</h3><p>Describe a scene in up to 500 characters and generate an image from it.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-folder"/></svg></div><h3>Everything in one place</h3><p>Find your creations in the Library to download, share or delete.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why -->
+<section aria-labelledby="why-h">
+  <div class="container why">
+    <div>
+      <span class="eyebrow">Why Ai Photo Editor</span>
+      <h2 id="why-h">Creative results without complicated editing</h2>
+      <p>Making a video or polishing a photo usually means juggling several apps, timelines and settings. Ai Photo Editor brings these jobs together: you pick a template or a tool, choose your picture and the AI does the heavy lifting, so you spend your time on the idea instead of the interface.</p>
+    </div>
+    <ul class="ticks">
+      <li>Browse template categories on the Home screen and generate a video in a few simple steps.</li>
+      <li>Use focused tools such as the brush and eraser, Face Edit and background presets for precise changes.</li>
+      <li>Keep creating from your own prompts, with inspiration styles like Portrait, Anime, Fantasy, Cinematic, Nature and Architecture.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Main features -->
+<section class="alt" id="features" aria-labelledby="feat-h">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">Features</span><h2 id="feat-h">Everything Ai Photo Editor can do</h2><p>Six main tools, plus handy ways to find inspiration and keep your work organised.</p></div>
+
+    <article class="feature">
+      <div class="media"><img class="shot" src="assets/img/screen-video.webp" width="390" height="693" alt="Image to Video screen showing a photo turned into an animated portrait and the Generate video button" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="tag">Image to Video</p>
+        <h3>Animate any photo with an AI template</h3>
+        <p>Open the Home screen, browse the template categories and pick a style that fits your idea. Choose your photo, tap Generate video and the app transforms it into a short clip, with no timeline and no manual keyframes.</p>
+        <ul class="ticks">
+          <li>Template categories such as All, Cinematic and Fantasy, each with a preview.</li>
+          <li>Named looks like Spring Motion, City Orbit, Golden Love and Anime Flow.</li>
+          <li>One tap on Generate video to start, then share or download the result.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="media"><img class="shot" src="assets/img/screen-remove.webp" width="390" height="693" alt="Remove Object screen with a highlighted couple on a beach, Brush and Eraser buttons and a size slider" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="tag">Remove Object</p>
+        <h3>Erase distractions in one tap</h3>
+        <p>Got a stranger in the background or something that spoils the shot? Brush over it, tap Remove object and the AI fills the space so the picture looks natural again. You can fine-tune the selection before you commit.</p>
+        <ul class="ticks">
+          <li>Brush to mark the object and Eraser to correct the selection.</li>
+          <li>Adjustable brush size, so you can be precise on small details.</li>
+          <li>Undo and redo buttons while you work, plus an AI result preview.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="media"><img class="shot" src="assets/img/screen-beauty.webp" width="390" height="693" alt="Beauty Studio screen with a portrait and a toolbar of Face Edit, Retouch, Makeup, Body and Adjust" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="tag">Beauty Studio</p>
+        <h3>Retouch portraits with a full toolbar</h3>
+        <p>Beauty Studio puts the portrait tools in one place. Switch between Face Edit, Retouch, Makeup, Body and Adjust, refine the details you care about and tap Done when the look feels right.</p>
+        <ul class="ticks">
+          <li>Five tool groups along the bottom of the screen for quick switching.</li>
+          <li>Face guides that show which area you are editing.</li>
+          <li>A Done button to finish and keep the edit.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="media"><img class="shot" src="assets/img/screen-text.webp" width="390" height="693" alt="Text to Image screen with a prompt box and inspiration styles Portrait, Anime, Fantasy, Cinematic, Nature and Architecture" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="tag">Text to Image</p>
+        <h3>Describe a scene and see it appear</h3>
+        <p>Write what you imagine in the prompt box, up to 500 characters, and tap Generate image. If you are not sure where to start, the Need inspiration section offers ideas you can pick and then personalise with your own details.</p>
+        <ul class="ticks">
+          <li>A prompt box with a clear 500-character counter.</li>
+          <li>Inspiration styles: Portrait, Anime, Fantasy, Cinematic, Nature and Architecture.</li>
+          <li>AI Result previews that show what a finished idea can look like.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="media"><img class="shot" src="assets/img/screen-restore.webp" width="390" height="693" alt="Restored photo screen with a before and after slider comparing an old black and white photo with a colour result" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="tag">Photo Restore</p>
+        <h3>Bring old photos back to life</h3>
+        <p>Pick a faded, scratched or torn picture and let the AI restore it. A before and after slider lets you drag across the image and compare the original with the result before you save it.</p>
+        <ul class="ticks">
+          <li>Drag-to-compare slider with Before and After labels.</li>
+          <li>Save image to keep the result on your device.</li>
+          <li>Try again if you would like to run the restoration once more.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="media"><img class="shot" src="assets/img/screen-background.webp" width="390" height="693" alt="Choose a background screen with a flower photo cut out on a transparent background and presets None, Studio, Beach and Mountains" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="tag">Background</p>
+        <h3>Swap the backdrop behind your subject</h3>
+        <p>Separate the subject from its surroundings and choose a new setting. Start from a transparent background or try presets, then save the image or change the photo and start again.</p>
+        <ul class="ticks">
+          <li>Presets including None, Studio, Beach and Mountains.</li>
+          <li>Side-by-side view of the original and the cut-out subject.</li>
+          <li>Save image or Change photo with a single tap.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- More features -->
+<section aria-labelledby="more-h">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">More features</span><h2 id="more-h">Find ideas, retry and stay organised</h2><p>The small things that make creating with AI more enjoyable.</p></div>
+    <div class="grid g4">
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-compass"/></svg></div><h3>Discovery feed</h3><p>Browse video examples in different themes and effects to find styles you want to try next.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-refresh"/></svg></div><h3>Regeneration</h3><p>Not quite what you pictured? Generate again and compare alternative outputs from the same idea.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-folder"/></svg></div><h3>In-app Library</h3><p>Open your generated content any time, then download videos, share them with friends or delete them.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-heart"/></svg></div><h3>Likes and favourites</h3><p>Tap the like button on videos you enjoy in Discovery, and unlike them whenever you change your mind.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="alt" id="how-it-works" aria-labelledby="how-h">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">How it works</span><h2 id="how-h">From photo to result in three steps</h2><p>The same simple flow works for videos and for photo edits.</p></div>
+    <div class="steps">
+      <div class="step"><h3>Pick a photo and a style</h3><p>Install Ai Photo Editor from Google Play, then choose a video template or an editing tool and the photo you want to work with.</p></div>
+      <div class="step"><h3>Let the AI create</h3><p>Tap Generate video, Remove object, Save image or Generate image. The app processes your request and shows the result.</p></div>
+      <div class="step"><h3>Save, share or try again</h3><p>Download your creation, share it with friends, or regenerate with another template or duration to explore more options.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Made for -->
+<section aria-labelledby="for-h">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">Made for</span><h2 id="for-h">Who enjoys Ai Photo Editor</h2><p>Anyone who likes turning ideas and memories into something to share.</p></div>
+    <div class="grid g3">
+      <div class="card"><h3>Everyday creators</h3><p>Turn a favourite portrait into a short video with a ready-made template and share it with friends without learning an editing suite.</p></div>
+      <div class="card"><h3>Memory keepers</h3><p>Restore a faded family photo, remove a passer-by from a holiday snap or give a treasured picture a fresh background.</p></div>
+      <div class="card"><h3>Idea explorers</h3><p>Write a prompt, borrow a style from the inspiration list and see how many different looks you can discover from one thought.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Screenshots -->
+<section class="alt" aria-labelledby="shots-h">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">Screenshots</span><h2 id="shots-h">A look inside the app</h2><p>Swipe to see the main tools.</p></div>
+    <div class="gallery" tabindex="0" aria-label="App screenshots, scroll horizontally">
+      <figure><img class="shot" src="assets/img/screen-video.webp" width="390" height="693" alt="Image to Video with template picker" loading="lazy" decoding="async"><figcaption>Image to Video</figcaption></figure>
+      <figure><img class="shot" src="assets/img/screen-remove.webp" width="390" height="693" alt="Remove Object with brush and eraser" loading="lazy" decoding="async"><figcaption>Remove Object</figcaption></figure>
+      <figure><img class="shot" src="assets/img/screen-beauty.webp" width="390" height="693" alt="Beauty Studio toolbar" loading="lazy" decoding="async"><figcaption>Beauty Studio</figcaption></figure>
+      <figure><img class="shot" src="assets/img/screen-text.webp" width="390" height="693" alt="Text to Image prompt screen" loading="lazy" decoding="async"><figcaption>Text to Image</figcaption></figure>
+      <figure><img class="shot" src="assets/img/screen-restore.webp" width="390" height="693" alt="Restored photo before and after" loading="lazy" decoding="async"><figcaption>Photo Restore</figcaption></figure>
+      <figure><img class="shot" src="assets/img/screen-background.webp" width="390" height="693" alt="Choose a background presets" loading="lazy" decoding="async"><figcaption>Background</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Privacy -->
+<section aria-labelledby="priv-h">
+  <div class="container why">
+    <div>
+      <span class="eyebrow">Privacy and control</span>
+      <h2 id="priv-h">Your content stays yours</h2>
+      <p>We built Ai Photo Editor so that what you create is used for one purpose only: giving you the result you asked for. Read the full details in our <a href="policies.html">Privacy Policy</a>.</p>
+    </div>
+    <ul class="ticks priv">
+      <li>Content you submit is deleted automatically within 7 days.</li>
+      <li>We never use your personal information or content to train AI models.</li>
+      <li>We do not sell your personal information.</li>
+      <li>Ask us to delete your data at any time by email; see <a href="policies.html#delete-data">how to delete your data</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt" id="faq" aria-labelledby="faq-h">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">FAQ</span><h2 id="faq-h">Questions, answered</h2></div>
+    <div class="faq">
+      <details><summary>What is Ai Photo Editor?</summary><p>Ai Photo Editor is an Android app on Google Play that combines AI video creation with photo editing tools: image to video templates, object removal, beauty retouching, text to image, photo restoration and background changes.</p></details>
+      <details><summary>How do I make a video?</summary><p>Open the Home screen, browse the template categories, pick a style, choose your photo and tap Generate video. The app creates the video for you without any complicated editing.</p></details>
+      <details><summary>Can I try a different result?</summary><p>Yes. Generate the video again to explore alternative outputs, and experiment with the available templates and video durations to discover more creative possibilities.</p></details>
+      <details><summary>Where are my videos kept?</summary><p>Generated content appears in the in-app Library. From there you can download videos to your device, share them with friends or delete creations you no longer want to keep.</p></details>
+      <details><summary>How do credits work?</summary><p>Videos are generated with credits available in your account. Free users receive daily credits, and the number of credits a video needs varies depending on the selected template and the video duration.</p></details>
+      <details><summary>Can I remove an object from a photo?</summary><p>Yes. Open Remove Object, brush over what you want to take out, use the eraser to refine the selection, set the brush size and tap Remove object. Undo and redo are available while you work.</p></details>
+      <details><summary>How do I save favourite videos?</summary><p>While browsing the Discovery feed, tap the like button on a video you enjoy to add it to your favourites. You can unlike it at any time to update your collection.</p></details>
+      <details><summary>How is my data handled?</summary><p>Content you submit is used only to deliver the result you requested and is deleted automatically within 7 days. We do not sell personal information or use it to train AI models. See the <a href="policies.html">Privacy Policy</a> for the full details.</p></details>
+      <details><summary>How do I delete my data?</summary><p>Email <a href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a> with the subject "Delete my data". We complete deletion within 30 days. More information is in the <a href="policies.html#delete-data">Privacy Policy</a>.</p></details>
+      <details><summary>How do I contact support or send feedback?</summary><p>Write to <a href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a>. We read every suggestion from our users and use it to improve the app.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="final" id="get-the-app" aria-labelledby="cta-h">
+  <div class="container">
+    <img src="assets/img/icon.jpg" width="84" height="84" alt="Ai Photo Editor app icon" loading="lazy" decoding="async">
+    <h2 id="cta-h">Start creating with AI today</h2>
+    <p>Ai Photo Editor is an Android app, available on Google Play. Turn your next photo into a video or give an old favourite a fresh look.</p>
+    <span class="play-badge"><svg aria-hidden="true"><use href="#i-gplay"/></svg><span><small>Available on</small><strong>Google Play</strong></span></span>
+  </div>
+</section>
+
+<section aria-labelledby="contact-h" style="padding:56px 0">
+  <div class="container" style="text-align:center">
+    <h2 id="contact-h" style="font-size:1.6rem">Contact</h2>
+    <p>Questions or suggestions? Email <a href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a>. We would love to hear from you.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/img/icon.jpg" width="40" height="40" alt="" loading="lazy">Ai Photo Editor</div>
+        <p>An Android app on Google Play for AI video creation and photo editing.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="#features">Features</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#faq">FAQ</a></li></ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="policies.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="policies.html#delete-data">Delete your data</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a></li></ul>
+      </div>
+    </div>
+    <p class="copy"><a href="index.html">Home</a> · <a href="policies.html">Privacy Policy</a> · <a href="terms.html">Terms</a><br>© 2026 ANTAI Studio</p>
+  </div>
+</footer>
+</body>
+</html>
